@@ -1,0 +1,21 @@
+{
+  "title": "My travel book",
+  "pages": [
+    {
+      "country": "Country",
+      "city": "City",
+      "title": "Chapter title",
+      "subtitle": "Subtitle",
+      "text": "Your narrative.",
+      "photos": [
+        {
+          "file": "photos/my-photo.jpg",
+          "original": "IMG_0001.JPG",
+          "caption": "Your caption",
+          "selection": "keep",
+          "editing": "unmodified"
+        }
+      ]
+    }
+  ]
+}
